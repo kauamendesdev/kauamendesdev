@@ -23,7 +23,11 @@
 
 - LinkedIn: [Meu LinkedIn](https://www.linkedin.com/in/kaua-mendes-895205429/)
 
----
+### 🚀 Meu objetivo
+
+Construir uma base sólida em programação,
+desenvolver projetos práticos e evoluir
+constantemente como desenvolvedor de software.
 
 <p align="center">
   Obrigado pela visita! 😊
