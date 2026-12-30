@@ -1,16 +1,30 @@
-## Hi there 👋
+<h1 align="center">Olá! Eu sou o Kaua Mendes 👋</h1>
 
-<!--
-**kauamendesdev/kauamendesdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Estudante de Engenharia de Software | Desenvolvedor Back-end em formação</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 Sobre mim
+
+- 🎓 Estudante de Engenharia de Software.
+- ☕ Iniciando meus estudos em Java.
+- 🧠 Desenvolvendo minha base em lógica de programação e algoritmos.
+- 🚀 Tenho como objetivo me tornar desenvolvedor Back-end.
+- 📚 Sempre buscando aprender e evoluir na área de tecnologia.
+
+### 🎯 Atualmente estudando
+
+- Java
+- Lógica de programação
+- Algoritmos
+- Fundamentos do desenvolvimento de software
+
+### 📫 Onde me encontrar
+
+- LinkedIn: [Meu LinkedIn](https://www.linkedin.com/in/kaua-mendes-895205429/)
+
+---
+
+<p align="center">
+  Obrigado pela visita! 😊
+</p>
