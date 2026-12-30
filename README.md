@@ -18,6 +18,13 @@
 - Lógica de programação
 - Algoritmos
 - Fundamentos do desenvolvimento de software
+- ### 🛠️ Tecnologias em aprendizado
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java" height="45" alt="Java"/>
+</p>
+
+<p>🌱 Em breve: Git, GitHub, SQL e Spring Boot.</p>
 
 ### 📫 Onde me encontrar
 
